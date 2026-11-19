@@ -1,0 +1,115 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "afd-wallabia-bicolor",
+      "url": "https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531",
+      "kind": "taxon_authority",
+      "title": "Australian Faunal Directory (AFD) — Wallabia bicolor (Desmarest, 1804)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "ala-wallabia-bicolor",
+      "url": "https://bie.ala.org.au/species/https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531",
+      "kind": "species_profile",
+      "title": "Atlas of Living Australia (ALA) — Wallabia bicolor (Swamp Wallaby)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "ala-api",
+      "url": "https://api.ala.org.au",
+      "kind": "api",
+      "title": "Atlas of Living Australia (ALA) APIs",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "gbif-wallabia-bicolor-verified",
+      "url": "https://www.gbif.org/species/2440149",
+      "kind": "taxon_backbone",
+      "title": "GBIF Backbone — Wallabia bicolor (Desmarest, 1804) [verified speciesKey 2440149]",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "gbif-2440154-conflict-ref",
+      "url": "https://www.gbif.org/species/2440154",
+      "kind": "conflict_audit",
+      "title": "GBIF 2440154 (work-packet citation audit: resolves to Lagorchestes Gould, 1841 in GBIF Backbone; retained for identifier conflict trace)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "ncbi-wallabia-bicolor",
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/9330/",
+      "kind": "taxonomy_molecular",
+      "title": "NCBI Taxonomy — Wallabia bicolor (TaxID 9330; genus Wallabia TaxID 9329)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "nsw-npws-swamp-wallaby",
+      "url": "https://www.nationalparks.nsw.gov.au/plants-and-animals/swamp-wallaby",
+      "kind": "regional_profile",
+      "title": "NSW NPWS — Swamp Wallaby profile (coat, cheek stripe, long narrow feet, foraging, Kosciuszko region)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "kosciuszko-plan-of-management",
+      "url": "https://www.environment.nsw.gov.au/sites/default/files/kosciuszko-national-park-plan-of-management-210174.pdf",
+      "kind": "management_plan",
+      "title": "NSW NPWS Kosciuszko National Park Plan of Management (p. 71: Swamp Wallaby year-round subalpine presence)",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "nsw-bionet",
+      "url": "https://www.environment.nsw.gov.au/topics/animals-and-plants/biodiversity/nsw-bionet",
+      "kind": "biodiversity_atlas",
+      "title": "NSW BioNet Atlas",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "tern-ontology",
+      "url": "https://w3id.org/tern/ontologies/tern/",
+      "kind": "ontology",
+      "title": "TERN Ontology",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    },
+    {
+      "id": "local-contexts-tk-bc",
+      "url": "https://localcontexts.org/ontology/tk-bc.ttl#",
+      "kind": "biocultural_ontology",
+      "title": "Local Contexts Traditional Knowledge (TK) & Biocultural (BC) Labels Ontology",
+      "requires_api_key": false,
+      "auth": "none",
+      "created_at": 1794972780,
+      "updated_at": 1794972780
+    }
+  ]
+}

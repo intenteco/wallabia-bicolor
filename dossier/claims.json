@@ -1,0 +1,5224 @@
+{
+  "document_kind": "claim_ledger",
+  "schema_version": "ecopunk-model-claims-v2",
+  "catalogue": {
+    "id": "ecopunk-model-deliverables",
+    "version": "2026-10-24.2",
+    "sha256": "c0cb76151bf5d0776afaae4d59d7427efb65633bf359d3f4c2bda83c361c91cb"
+  },
+  "subject": {
+    "entity_id": "urn:qualia:taxon:wallabia_bicolor",
+    "dossier_id": "intenteco/wallabia-bicolor/eco-wp-03a",
+    "families": [
+      "fauna"
+    ],
+    "source_revision": "eco-wp-03a-ontology-v1",
+    "corpus_revision": "2026-11-18T03:36:00Z",
+    "requirements_baseline_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+    "package_content_refs": [
+      "ontology/taxon.ttl",
+      "ontology/index.ttl",
+      "dist/taxon.q42",
+      "dist/index.q42"
+    ],
+    "identifiers": [
+      {
+        "value": "urn:qualia:taxon:wallabia_bicolor",
+        "scheme": "qualia_taxon_urn",
+        "issuer_or_authority_ref": "IntentEco / QualiaDB",
+        "scope": "taxon_concept",
+        "source_ref": "ontology/taxon.ttl",
+        "association_status": "asserted",
+        "valid_from": "2026-11-18T03:36:00Z",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "value": "did:q42:taxon:wallabia_bicolor",
+        "scheme": "did:q42",
+        "issuer_or_authority_ref": "Q42 Mathematical Locator Fabric",
+        "scope": "taxon_concept",
+        "source_ref": "ontology/taxon.ttl",
+        "association_status": "asserted",
+        "valid_from": "2026-11-18T03:36:00Z",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl#q42taxon:wallabia_bicolor"
+      },
+      {
+        "value": "https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531",
+        "scheme": "AFD_LSID",
+        "issuer_or_authority_ref": "Australian Faunal Directory (DCCEEW / biodiversity.org.au)",
+        "scope": "taxon_concept",
+        "source_ref": "https://bie-ws.ala.org.au/ws/species/https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531.json",
+        "association_status": "verified",
+        "valid_from": "2026-11-18T03:36:00Z",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl#src:afd-wallabia-bicolor"
+      },
+      {
+        "value": "GBIF:2440149",
+        "scheme": "GBIF_Backbone_SpeciesKey",
+        "issuer_or_authority_ref": "Global Biodiversity Information Facility (GBIF)",
+        "scope": "taxon_concept",
+        "source_ref": "https://api.gbif.org/v1/species/match?name=Wallabia%20bicolor",
+        "association_status": "verified",
+        "valid_from": "2026-11-18T03:36:00Z",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl#src:gbif-2440149"
+      },
+      {
+        "value": "NCBITaxon:9330",
+        "scheme": "NCBI_Taxonomy",
+        "issuer_or_authority_ref": "National Center for Biotechnology Information (NCBI)",
+        "scope": "taxon_concept",
+        "source_ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=taxonomy&id=9330&retmode=json",
+        "association_status": "verified",
+        "valid_from": "2026-11-18T03:36:00Z",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl#src:ncbi-9330"
+      },
+      {
+        "value": "GBIF:2440154",
+        "scheme": "GBIF_Backbone_Key",
+        "issuer_or_authority_ref": "ECO-WP-03A prompt citation vs GBIF Backbone API",
+        "scope": "conflict_audit",
+        "source_ref": "https://api.gbif.org/v1/species/2440154",
+        "association_status": "disputed",
+        "valid_from": "2026-11-18T03:36:00Z",
+        "valid_until": "",
+        "mapping_ref": "ontology/taxon.ttl#claim:gbif-2440154-discrepancy"
+      },
+      {
+        "value": "GBIF:2440182",
+        "scheme": "GBIF_Backbone_Key",
+        "issuer_or_authority_ref": "Legacy east_coast_fauna_64.ttl",
+        "scope": "legacy_conflict_audit",
+        "source_ref": "https://api.gbif.org/v1/species/2440182",
+        "association_status": "retired",
+        "valid_from": "",
+        "valid_until": "2026-11-18T03:36:00Z",
+        "mapping_ref": "ontology/taxon.ttl#claim:gbif-2440154-discrepancy"
+      }
+    ],
+    "identifier_mapping_refs": [
+      "ontology/taxon.ttl#claim:gbif-2440154-discrepancy"
+    ]
+  },
+  "reported_status": "incomplete",
+  "profiles": [
+    {
+      "id": "film",
+      "style": "Photorealistic anatomical & natural-history film fidelity",
+      "delivery_target": "Offline high-detail render / FilmCraft handoff (ECO-WP-03B pending)",
+      "criteria_ref": "C:\\github\\eco-intent\\devdocs\\se-australia-species-production-spec.md",
+      "status": "unassessed",
+      "representation_refs": []
+    },
+    {
+      "id": "open_world_game",
+      "style": "Real-time 3-layer PBR + 24-joint PGA rig + InstanceState64 habitat LODs",
+      "delivery_target": "Real-time Etalon/Synth native runtime (ECO-WP-03B pending)",
+      "criteria_ref": "C:\\github\\eco-intent\\devdocs\\se-australia-species-production-spec.md",
+      "status": "unassessed",
+      "representation_refs": []
+    },
+    {
+      "id": "cartoon",
+      "style": "Expressive stylized silhouette preserving diagnostic cheek stripe, rufous chest, long tail & syndactyl pes",
+      "delivery_target": "Realtime/film stylized target (ECO-WP-03B pending)",
+      "criteria_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+      "status": "unassessed",
+      "representation_refs": []
+    }
+  ],
+  "inventories": {
+    "admission_negative_case": [],
+    "animal_behaviour": [
+      {
+        "id": "bhv_browse",
+        "description": "Crepuscular/nocturnal/cathemeral understory browsing & truffle excavation",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "bhv_alarm_thump",
+        "description": "Single heavy hind-foot thump & nasal grunt alarm",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "animal_interaction": [
+      {
+        "id": "int_mycophagy",
+        "description": "Mycorrhizal truffle spore dispersal symbiosis",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "animal_process": [
+      {
+        "id": "proc_diapause",
+        "description": "Continuous embryonic diapause & overlapping gestation/lactation",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "proc_bmr",
+        "description": "Marsupial endotherm metabolism (24.5 W BMR, 36.3 C)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "animal_relation": [
+      {
+        "id": "rel_trophic_browse",
+        "description": "Selective browsing (Pteridium, Dicksonia, Acacia, Eucalyptus, hypogeous truffles)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "rel_biocultural_country",
+        "description": "SE Australian Custodial Country across 9 Nations under SPC",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "animal_state": [
+      {
+        "id": "state_healthy",
+        "description": "Healthy unimpaired ROM envelope",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "state_injured_limp",
+        "description": "Post-injury guarding/asymmetric limp above ROM injury threshold",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "attachment": [],
+    "avatar_action": [],
+    "avatar_behaviour": [],
+    "avatar_expression": [],
+    "avatar_variant": [],
+    "behaviour": [],
+    "behaviour_case": [],
+    "clip": [],
+    "compatible_variant": [],
+    "component": [
+      {
+        "id": "anat_osteology",
+        "description": "UBERON:0001434 Skeletal system (cranium, dentition, spine, ribcage, forelimb, pelvis+epipubic, hindlimb, syndactyl pes, caudal)",
+        "source_ref": "ontology/taxon.ttl#anat:skeletal_system",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "anat_myology",
+        "description": "UBERON:0001630 Muscular system (masticatory, epaxial, pectoral, forelimb flexors, gluteal/hamstrings, gastrocnemius-Achilles spring, caudal)",
+        "source_ref": "ontology/taxon.ttl#anat:muscular_system",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "anat_pelage",
+        "description": "UBERON:0002416 Countershaded bicolor pelage (charcoal dorsal, rufous ventral, buff-ochre cheek stripe, dark extremities)",
+        "source_ref": "ontology/taxon.ttl#anat:countershaded_pelage",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "anat_pinnae",
+        "description": "UBERON:0001757 Cupped external pinnae",
+        "source_ref": "ontology/taxon.ttl#anat:external_pinnae",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "anat_pes",
+        "description": "UBERON:0002387 Syndactylous hind pes (digits II-III grooming, elongated 4th metatarsal)",
+        "source_ref": "ontology/taxon.ttl#anat:syndactylous_hind_pes",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "anat_tail",
+        "description": "UBERON:0002415 Tapered muscular counterbalance tail",
+        "source_ref": "ontology/taxon.ttl#anat:caudal_tail",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "contact_case": [],
+    "conversion": [],
+    "corrective": [],
+    "damage_transition": [],
+    "device_profile": [],
+    "environment_case": [],
+    "environment_layer": [],
+    "environment_process": [],
+    "environment_scenario": [],
+    "environment_transition": [],
+    "failure_mode": [],
+    "film_action": [],
+    "film_shot": [],
+    "film_simulation": [],
+    "game_interaction": [],
+    "graph_partition": [
+      {
+        "id": "q42_taxon",
+        "description": "Sealed taxon & biophysical NQuin volume (500 quins)",
+        "source_ref": "dist/taxon.q42",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "q42_index",
+        "description": "Sealed DCAT package index NQuin volume (70 quins)",
+        "source_ref": "dist/index.q42",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "installation_case": [],
+    "interaction": [],
+    "life_stage": [
+      {
+        "id": "pouch_young",
+        "description": "Pouch young (0-8.5 mo, age_norm 0.00-0.18)",
+        "source_ref": "ontology/taxon.ttl#stage:pouch_young",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "juvenile_at_foot",
+        "description": "Juvenile-at-foot (8.5-15 mo, age_norm 0.18-0.38)",
+        "source_ref": "ontology/taxon.ttl#stage:juvenile_at_foot",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "subadult",
+        "description": "Subadult dispersal stage (age_norm 0.38-0.60)",
+        "source_ref": "ontology/taxon.ttl#stage:subadult",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "adult_female",
+        "description": "Adult female (2n=10 XX, 13.0-15.5 kg, embryonic diapause)",
+        "source_ref": "ontology/taxon.ttl#stage:adult_female",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "adult_male",
+        "description": "Adult male (2n=11 XY1Y2, 16.0-20.5 kg)",
+        "source_ref": "ontology/taxon.ttl#stage:adult_male",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "lifecycle_transition": [],
+    "locomotor_mode": [
+      {
+        "id": "loco_pentapedal_browse",
+        "description": "Low head-down pentapedal/quadrupedal browsing gait (0.6-1.4 m/s)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "loco_saltatorial_hop",
+        "description": "High-speed bipedal elastic-recoil saltatorial hop (4.5-13.2 m/s)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "loco_cryptic_freeze",
+        "description": "Cryptic understory freeze preceding zig-zag flight",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "lod": [],
+    "lod_transition": [],
+    "made_process": [],
+    "made_scenario": [],
+    "material_map": [],
+    "mechanism": [],
+    "media_resource": [],
+    "micro_lifecycle": [],
+    "micro_process": [],
+    "micro_structure": [],
+    "movement": [],
+    "movement_scenario": [],
+    "movement_state": [],
+    "operating_mode": [],
+    "organ": [],
+    "payload_type": [],
+    "phenology": [],
+    "physical_component": [],
+    "physical_damage_case": [],
+    "physical_facet": [],
+    "physical_system": [],
+    "placement_rule": [],
+    "plant_damage": [],
+    "plant_motion": [],
+    "plant_process": [],
+    "plant_relation": [],
+    "port": [],
+    "profile": [
+      {
+        "id": "film",
+        "description": "Film delivery profile",
+        "source_ref": "dossier/claims.json",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "open_world_game",
+        "description": "Open-world game delivery profile",
+        "source_ref": "dossier/claims.json",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "cartoon",
+        "description": "Cartoon delivery profile",
+        "source_ref": "dossier/claims.json",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "qualification_case": [],
+    "qualification_run": [],
+    "query_case": [
+      {
+        "id": "sparql_taxon_dump",
+        "description": "query_sparql SELECT ?s ?p ?o on dist/taxon.q42 (500 quins)",
+        "source_ref": "dist/taxon.q42",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "sparql_index_dump",
+        "description": "query_sparql SELECT ?s ?p ?o on dist/index.q42 (70 quins)",
+        "source_ref": "dist/index.q42",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "relation_family": [
+      {
+        "id": "rel_trophic_browse",
+        "description": "Selective browsing (Pteridium, Dicksonia, Acacia, Eucalyptus, hypogeous truffles)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "rel_biocultural_country",
+        "description": "SE Australian Custodial Country across 9 Nations under SPC",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "render_feature": [],
+    "representation": [],
+    "resource_process": [],
+    "review_domain": [],
+    "rig": [],
+    "rig_compatibility": [],
+    "rig_feature": [],
+    "scientific_model": [],
+    "scientific_scale": [],
+    "secondary_system": [],
+    "section_view": [],
+    "sound": [],
+    "sound_event": [],
+    "source": [
+      {
+        "id": "src_afd",
+        "description": "Australian Faunal Directory Wallabia bicolor",
+        "source_ref": "https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "src_ala",
+        "description": "Atlas of Living Australia Wallabia bicolor",
+        "source_ref": "https://bie.ala.org.au/species/https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "src_gbif",
+        "description": "GBIF Backbone 2440149",
+        "source_ref": "https://www.gbif.org/species/2440149",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "src_ncbi",
+        "description": "NCBI Taxonomy 9330",
+        "source_ref": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/9330/",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "src_npws",
+        "description": "NSW NPWS Swamp Wallaby profile",
+        "source_ref": "https://www.nationalparks.nsw.gov.au/plants-and-animals/swamp-wallaby",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "src_kosciuszko_pom",
+        "description": "Kosciuszko National Park Plan of Management (p. 71)",
+        "source_ref": "https://www.environment.nsw.gov.au/sites/default/files/kosciuszko-national-park-plan-of-management-210174.pdf",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "stimulus_response": [],
+    "surface": [],
+    "surface_state": [],
+    "toon_action": [],
+    "toon_render_case": [],
+    "toon_rig_feature": [],
+    "toon_target": [],
+    "trait": [
+      {
+        "id": "trait_karyotype",
+        "description": "Karyotype 2n=10 female (XX) / 2n=11 male (XY1Y2)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "trait_dimensions",
+        "description": "Head-body 0.66-0.85 m; tail 0.64-0.86 m; crouched height 0.58-0.72 m; mass 13.0-20.5 kg",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "trait_bmr",
+        "description": "Basal metabolic rate 24.5 W (BMR = 2.86 * M^0.75 W)",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "trait_rom",
+        "description": "Joint ROM bounds (rad) for hip, knee, ankle, shoulder, elbow, spine, neck, tail",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "transition": [],
+    "twin_model": [],
+    "variant": [
+      {
+        "id": "pouch_young",
+        "description": "Pouch young (0-8.5 mo, age_norm 0.00-0.18)",
+        "source_ref": "ontology/taxon.ttl#stage:pouch_young",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "juvenile_at_foot",
+        "description": "Juvenile-at-foot (8.5-15 mo, age_norm 0.18-0.38)",
+        "source_ref": "ontology/taxon.ttl#stage:juvenile_at_foot",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "subadult",
+        "description": "Subadult dispersal stage (age_norm 0.38-0.60)",
+        "source_ref": "ontology/taxon.ttl#stage:subadult",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "adult_female",
+        "description": "Adult female (2n=10 XX, 13.0-15.5 kg, embryonic diapause)",
+        "source_ref": "ontology/taxon.ttl#stage:adult_female",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "adult_male",
+        "description": "Adult male (2n=11 XY1Y2, 16.0-20.5 kg)",
+        "source_ref": "ontology/taxon.ttl#stage:adult_male",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "work_procedure": [],
+    "world_case": [],
+    "subject_identifier": [
+      {
+        "id": "id_qualia_urn",
+        "description": "urn:qualia:taxon:wallabia_bicolor",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "id_did_q42",
+        "description": "did:q42:taxon:wallabia_bicolor",
+        "source_ref": "ontology/taxon.ttl",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "id_afd_lsid",
+        "description": "AFD https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531",
+        "source_ref": "https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "id_gbif_2440149",
+        "description": "GBIF Backbone 2440149 (Wallabia bicolor)",
+        "source_ref": "https://www.gbif.org/species/2440149",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "id_ncbi_9330",
+        "description": "NCBI Taxonomy 9330 (Wallabia bicolor)",
+        "source_ref": "https://www.ncbi.nlm.nih.gov/datasets/taxonomy/9330/",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ],
+    "identifier_mapping": [
+      {
+        "id": "map_gbif_2440154_conflict",
+        "description": "Audit: prompt GBIF 2440154 resolves to Lagorchestes vs verified 2440149 Wallabia bicolor",
+        "source_ref": "ontology/taxon.ttl#claim:gbif-2440154-discrepancy",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      },
+      {
+        "id": "map_gbif_2440182_retired",
+        "description": "Audit: legacy east_coast_fauna_64.ttl GBIF 2440182 returns HTTP 404",
+        "source_ref": "ontology/taxon.ttl#claim:gbif-2440154-discrepancy",
+        "compatibility_ref": "ontology/taxon.ttl#qualia:wallabia_bicolor"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "deliverable_id": "ID-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Recorded taxon identifiers (urn:qualia:taxon:wallabia_bicolor, did:q42:taxon:wallabia_bicolor, AFD LSID, GBIF:2440149, NCBI:9330) and audited GBIF:2440154 conflict; specimen/depiction instances pending ECO-WP-03B.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Separated taxon concept, organism template, regional occurrence, and conflict audit mappings in taxon.ttl and index.ttl; CAD/HMC release mappings pending ECO-WP-03B.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Enumerated osteology (UBERON:0001434), myology (UBERON:0001630), and pelage/sensory integument (UBERON:0002416) subsystems; 3D mesh/part bindings pending ECO-WP-03B.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ID-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Inventoried AFD, ALA, GBIF, NCBI, NSW NPWS, and Kosciuszko Plan of Management references in .synth/bookmarks.json and taxon.ttl; exact specimen voucher selection pending.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Reconciled Wallabia bicolor (Desmarest, 1804) taxonomy and preserved GBIF 2440154 (Lagorchestes) / 2440182 (404) conflict trace; domain review pending.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Compiled ontology/taxon.ttl (500 quins) and ontology/index.ttl (70 quins) into dist/*.q42; HMC runtime partition reconciliation pending ECO-WP-03B.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Packed Darwin Core, UBERON, RO, ENVO, TK/BC, and Q42 predicates into offline-queryable .q42 volumes; SHACL shapes validation pending.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Stored typed morphometrics, BMR, allometric scaling equations, and joint ROM bounds (rad) in taxon.ttl; population/specimen uncertainty review pending.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Bound anatomical subsystem IDs to UBERON CURIEs in taxon.ttl and index.ttl; representation submesh bindings pending ECO-WP-03B.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Preserved Kosciuszko subalpine Plan of Management (p. 71) and NSW NPWS regional context without asserting universal microsite presence.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Encoded browser diet (ferns, shrubs, Eucalyptus, hypogeous truffles) via RO relations in taxon.ttl.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Encoded continuous embryonic diapause, cathemeral/crepuscular activity, and gait mechanics in taxon.ttl.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Declared Social Permissive Commons (SPC) and 9 SE Australian Custodial Country nodes under TK/BC; formal rights review pending.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-11",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Distinguished regional references, literature bounds, and template parameters in taxon.ttl and dossier/claims.json.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "KN-12",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Core identifier/knowledge deliverable for Wallabia bicolor.",
+        "applicability_authority_ref": "",
+        "claim_status": "partial",
+        "claim": "Executed offline query_sparql verification on dist/taxon.q42 (500 bindings) and dist/index.q42 (70 bindings).",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-index-ttl",
+          "ev-taxon-q42-compile-sparql",
+          "ev-index-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete ECO-WP-03B 3D CAD/.hmc bindings and obtain ECO-WP-GATE-W1 domain/technical/rights review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "SRC-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GEO-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MAT-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FILM-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "GAME-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "TOON-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "RIG-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-11",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MOV-12",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-11",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-12",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-13",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "BHV-14",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-01",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-02",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-03",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-04",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-05",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-06",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-07",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FLORA-08",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "FAUNA-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-01",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-02",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-03",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-04",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-05",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-06",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-07",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-08",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-09",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-10",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-11",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MADE-12",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-01",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-02",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-03",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-04",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-05",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "MICRO-06",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-01",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-02",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-03",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-04",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-05",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "ENV-06",
+      "assessment": {
+        "applicability": "not_applicable_proposed",
+        "applicability_rationale": "Subject family is fauna (Wallabia bicolor); non-fauna supplement proposed not applicable pending applicability authority decision.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [],
+        "remaining_work": "Pending applicability authority confirmation for non-fauna supplement."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "HUM-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PHY-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "AUD-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-11",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "PKG-12",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "QA-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Applicable to Wallabia bicolor fauna production and target profiles.",
+        "applicability_authority_ref": "",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Pending ECO-WP-03B CAD/rig/material/.hmc authoring and ECO-WP-GATE-W1 technical/visual/domain review."
+      },
+      "cases": []
+    }
+  ],
+  "evidence_index": [
+    {
+      "id": "ev-taxon-ttl",
+      "kind": "source_inspection",
+      "artifact_refs": [
+        "ontology/taxon.ttl"
+      ],
+      "input_refs": [
+        "https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531",
+        "https://www.gbif.org/species/2440149",
+        "https://www.nationalparks.nsw.gov.au/plants-and-animals/swamp-wallaby",
+        "https://www.environment.nsw.gov.au/sites/default/files/kosciuszko-national-park-plan-of-management-210174.pdf"
+      ],
+      "method_ref": "W3C Turtle 1.1 authoring & biodiversity API verification",
+      "result": "Authored taxon.ttl with verified identifiers, conflict trace, UBERON subsystems, ROM bounds, InstanceState64 stages, and 9 Country nodes.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\wallabia-bicolor\\ontology\\taxon.ttl",
+      "content_sha256": "282c07e123e360307073b5dd86bd4ca32f10c8022bd017a84189c17aea9bd17b",
+      "issued_by": "species-ontology-researcher (ECO-WP-03A)",
+      "at": "2026-11-18T03:36:00Z",
+      "scope": "ECO-WP-03A ontology source"
+    },
+    {
+      "id": "ev-index-ttl",
+      "kind": "source_inspection",
+      "artifact_refs": [
+        "ontology/index.ttl"
+      ],
+      "input_refs": [
+        "ontology/taxon.ttl"
+      ],
+      "method_ref": "DCAT dataset & distribution manifest authoring",
+      "result": "Authored index.ttl linking taxon.ttl, compiled .q42 volumes, claims.json, and pending ECO-WP-03B CAD/HMC artifacts.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\wallabia-bicolor\\ontology\\index.ttl",
+      "content_sha256": "64eb111f0b52cbce0a3cd28c27dc6b176f92a2bf8ecacaa0226454428b8755d6",
+      "issued_by": "species-ontology-researcher (ECO-WP-03A)",
+      "at": "2026-11-18T03:36:00Z",
+      "scope": "ECO-WP-03A DCAT manifest"
+    },
+    {
+      "id": "ev-taxon-q42-compile-sparql",
+      "kind": "build",
+      "artifact_refs": [
+        "dist/taxon.q42"
+      ],
+      "input_refs": [
+        "ontology/taxon.ttl"
+      ],
+      "method_ref": "mcp_synth_synth_compile_q42 + query_sparql(vault_path)",
+      "result": "Compiled intenteco-wbic-03a-taxon.q42 (500 quins, 464 lex terms) and verified 500 returned bindings via query_sparql.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\wallabia-bicolor\\dist\\taxon.q42",
+      "content_sha256": "5302ac52b7a57b9675c769b77a5b77a8782978442ccc1e68531a083fd851ca57",
+      "issued_by": "synth-mcp-q42-compiler",
+      "at": "2026-11-18T03:36:00Z",
+      "scope": "ECO-WP-03A compiled graph"
+    },
+    {
+      "id": "ev-index-q42-compile-sparql",
+      "kind": "build",
+      "artifact_refs": [
+        "dist/index.q42"
+      ],
+      "input_refs": [
+        "ontology/index.ttl"
+      ],
+      "method_ref": "mcp_synth_synth_compile_q42 + query_sparql(vault_path)",
+      "result": "Compiled intenteco-wbic-03a-index.q42 (70 quins, 73 lex terms) and verified 70 returned bindings via query_sparql.",
+      "status": "passed",
+      "location": "C:\\github\\eco-intent\\wallabia-bicolor\\dist\\index.q42",
+      "content_sha256": "bf75b7671598cdcb72a8e2d44fa60ea9aa3d52ae9bc268679e60d6fd9f703953",
+      "issued_by": "synth-mcp-q42-compiler",
+      "at": "2026-11-18T03:36:00Z",
+      "scope": "ECO-WP-03A compiled package index"
+    }
+  ],
+  "review_index": [
+    {
+      "id": "rev-domain-pending",
+      "domain": "domain",
+      "reviewer": "unassigned-zoological-domain-reviewer",
+      "reviewer_kind": "human",
+      "authority_ref": "ECO-WP-GATE-W1",
+      "decision": "pending",
+      "artifact_refs": [
+        "ontology/taxon.ttl",
+        "dossier/claims.json"
+      ],
+      "evidence_refs": [
+        "ev-taxon-ttl",
+        "ev-taxon-q42-compile-sparql"
+      ],
+      "scope": "Zoological specimen selection, morphometrics, ROM & lifecycle domain sign-off",
+      "at": "2026-11-18T03:36:00Z",
+      "decision_record_ref": "pending-eco-wp-gate-w1"
+    },
+    {
+      "id": "rev-visual-pending",
+      "domain": "visual",
+      "reviewer": "unassigned-visual-reviewer",
+      "reviewer_kind": "human",
+      "authority_ref": "ECO-WP-GATE-W1",
+      "decision": "pending",
+      "artifact_refs": [
+        "dossier/claims.json"
+      ],
+      "evidence_refs": [],
+      "scope": "Orthographic PNG/SVG and film/game/cartoon profile visual review (blocked until ECO-WP-03B)",
+      "at": "2026-11-18T03:36:00Z",
+      "decision_record_ref": "pending-eco-wp-03b"
+    },
+    {
+      "id": "rev-rights-pending",
+      "domain": "rights",
+      "reviewer": "unassigned-rights-biocultural-reviewer",
+      "reviewer_kind": "human",
+      "authority_ref": "ECO-WP-GATE-W1",
+      "decision": "pending",
+      "artifact_refs": [
+        "ontology/taxon.ttl",
+        "dossier/claims.json"
+      ],
+      "evidence_refs": [
+        "ev-taxon-ttl"
+      ],
+      "scope": "Biocultural Country provenance & source rights/SPC review",
+      "at": "2026-11-18T03:36:00Z",
+      "decision_record_ref": "pending-eco-wp-gate-w1"
+    }
+  ],
+  "subject_specific_claims": [
+    {
+      "deliverable_id": "WALLABY-01",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "partial",
+        "claim": "Working locality (Kosciuszko/SE Australia) and candidate Wallabia bicolor (Desmarest, 1804) documented with AFD/ALA/GBIF 2440149/NCBI 9330 and GBIF 2440154 conflict audit; specimen selection & domain review pending.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-taxon-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Working locality (Kosciuszko/SE Australia) and candidate Wallabia bicolor (Desmarest, 1804) documented with AFD/ALA/GBIF 2440149/NCBI 9330 and GBIF 2440154 conflict audit; specimen selection & domain review pending."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-02",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "partial",
+        "claim": "Initial taxonomic, UBERON anatomical, biophysical, ecological, and Country knowledge inventory compiled into taxon.ttl and .q42; corpus completeness & access partition review pending.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-taxon-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Initial taxonomic, UBERON anatomical, biophysical, ecological, and Country knowledge inventory compiled into taxon.ttl and .q42; corpus completeness & access partition review pending."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-03",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "partial",
+        "claim": "InstanceState64 ontogenetic stage bounds (pouch_young, juvenile_at_foot, subadult, adult_female, adult_male) defined in taxon.ttl; seasonal/condition variant review pending.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-taxon-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "InstanceState64 ontogenetic stage bounds (pouch_young, juvenile_at_foot, subadult, adult_female, adult_male) defined in taxon.ttl; seasonal/condition variant review pending."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-04",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Diagnostic proportions and UBERON subsystems outlined in taxon.ttl; editable 3D body plan, multi-station lofts, and orthographic proportion review pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-05",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Continuous inspectable 3D surfaces and joint transitions pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-06",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Countershaded charcoal-brown/rufous-orange/buff cheek-stripe PBR coat recipes and reference-backed visual review pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-07",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Joint ROM bounds (rad) authored in taxon.ttl; 24-joint PGA rig, skinning, ground contacts, and visual/technical rig verification pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-08",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Ontogenetic stages and embryonic diapause metadata authored in taxon.ttl; authored lifecycle state machine and domain review pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-09",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Locomotor gaits (browse vs saltatorial hop) and alarm thump authored in taxon.ttl; full behaviour/state inventory & runtime verification pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-10",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "partial",
+        "claim": "Kosciuszko POM (p. 71), NSW NPWS habitat notes, trophic RO links, and 9 Country nodes recorded in taxon.ttl; synthetic placement and ecology review pending ECO-WP-03B.",
+        "claimant": "species-ontology-researcher (ECO-WP-03A)",
+        "evaluated_at": "2026-11-18T03:36:00Z",
+        "artifact_refs": [
+          "ontology/taxon.ttl",
+          "ontology/index.ttl",
+          "dist/taxon.q42",
+          "dist/index.q42"
+        ],
+        "evidence_refs": [
+          "ev-taxon-ttl",
+          "ev-taxon-q42-compile-sparql"
+        ],
+        "review_refs": [
+          "rev-domain-pending"
+        ],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Kosciuszko POM (p. 71), NSW NPWS habitat notes, trophic RO links, and 9 Country nodes recorded in taxon.ttl; synthetic placement and ecology review pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-11",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Safe habitat/civics observation scenario authoring and review pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-12",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Independent film, open_world_game, and cartoon profile deliverables and reviews pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-13",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Complete versioned .hmc container packaging and native selective discovery pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-14",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Social Permissive Commons (SPC) and TK/BC Country attribution initialized in taxon.ttl; full contributor/source rights ledger review pending."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-15",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Native Qualia/Poet stack execution qualification pending ECO-WP-03B."
+      },
+      "cases": []
+    },
+    {
+      "deliverable_id": "WALLABY-16",
+      "assessment": {
+        "applicability": "required",
+        "applicability_rationale": "Mandatory subject-specific acceptance case from biological-reference/wallaby-cases.md.",
+        "applicability_authority_ref": "C:\\github\\ecopunk\\docs\\qa\\implementation-2026-10-26\\biological-reference\\wallaby-cases.md",
+        "claim_status": "unassessed",
+        "claim": "",
+        "claimant": "",
+        "evaluated_at": "",
+        "artifact_refs": [],
+        "evidence_refs": [],
+        "review_refs": [],
+        "blocked_by": [
+          "ECO-WP-03B",
+          "ECO-WP-GATE-W1"
+        ],
+        "remaining_work": "Dossier closure pending completion of all catalogue and WALLABY-01..15 obligations and human gate acceptance."
+      },
+      "cases": []
+    }
+  ],
+  "native_gate_report_ref": ""
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v1",
+  "name": "wallabia-bicolor",
+  "brief": "Wallabia bicolor (Desmarest, 1804) — Swamp Wallaby hypermedia species repository (South-Eastern Australia corridor). ECO-WP-03A covers ontological, anatomical, biomechanical, ethological, and biocultural provenance; ECO-WP-03B will produce the 3-layer .vibe CAD and .hmc distribution.",
+  "sources": [
+    "ontology",
+    "source"
+  ],
+  "working": "dossier",
+  "delivered": "dist"
+}

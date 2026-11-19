@@ -1,0 +1,142 @@
+{
+  "binary": {
+    "path": "C:\\github\\synth\\target-prod\\debug\\synth-mcp.exe",
+    "sha256": "e2d9c98fd81cd7910a099275153a262c196ec25f24c8f5995f863a72a22e8f46",
+    "version": "0.1.0"
+  },
+  "catalog": {
+    "count": 150,
+    "sha256": "a23d4087e6d3327695f24297a0cf0a71021c40aaa24f1293d5e84a9924358d36"
+  },
+  "execution_host": "synth.production",
+  "handle_lifetime": "one source evaluation; only encoded resources in this receipt are durable",
+  "hmc": {
+    "bytes": 3605370,
+    "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8.hmc",
+    "sha256": "f39567d8b87e0ba6f90218f8752d3b32af902f521a7adaab9a94e75313dfcb7f"
+  },
+  "inputs": [],
+  "limits": {
+    "accounting_scope": "per-revision logical component allowances; overlapping candidates and clones are not a process-peak or allocator bound",
+    "asset_work_units": 500000000,
+    "combined_logical_budget_bytes": 312475648,
+    "effective_asset_work_units": 499032576,
+    "effective_host_bytes": 237477888,
+    "evaluation_steps": 967424,
+    "evaluation_workspace_bytes": 44040192,
+    "package_bytes": 335544320,
+    "resource_bytes": 67108864,
+    "source_available_bytes": 2097152,
+    "source_bytes": 241856,
+    "source_reservation_bytes": 30957568,
+    "source_reservation_kind": "conservative logical estimate, not an allocator bound",
+    "source_work_units": 967424,
+    "standalone_wire_bytes": 4194304,
+    "total_resource_bytes": 268435456
+  },
+  "native_reviews": [],
+  "presentation_path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8.html",
+  "producer": {
+    "id": "files",
+    "version": "2"
+  },
+  "quality_profile": "production16",
+  "requested_reviews": [
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8-review-0",
+      "resource": "wallabia-bicolor.10d",
+      "status": "pending"
+    }
+  ],
+  "resources": [
+    {
+      "bytes": 88918,
+      "key": "blueprint.svg",
+      "kind": "svg",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\blueprint.svg",
+      "sha256": "f5a77ef31de67d6193d1914f421a0d89045b11131b137ce7001b5b711d8d9157"
+    },
+    {
+      "bytes": 34800,
+      "key": "fur-colour.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\fur-colour.png",
+      "sha256": "a97d13fa8d0ad45c59bb747ebbd5f6ddfe657a7591e6c3da989fda50e6030806"
+    },
+    {
+      "bytes": 44109,
+      "key": "fur-normal.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\fur-normal.png",
+      "sha256": "4d8eeff4da1c4c4af8732ba577ec250d73b24efd7b15e7faee6faace90239c11"
+    },
+    {
+      "bytes": 15512,
+      "key": "fur-orm.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\fur-orm.png",
+      "sha256": "9c402ee8cb55fbf8c109c3abaa0dfad7977e8ef0d7b57f59480968e8afcdc131"
+    },
+    {
+      "bytes": 1501,
+      "key": "hair-bsdf.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\hair-bsdf.png",
+      "sha256": "066b8006a50ec723df88343d887ea27fa0cb01b719e3c3cc4a3530865d4ae47a"
+    },
+    {
+      "bytes": 311,
+      "key": "rig-packet.json",
+      "kind": "json",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\rig-packet.json",
+      "sha256": "6f249557d77cb704aef4132e2fd8bfc5fc903861187f6f1d25ef15242b3ba79a"
+    },
+    {
+      "bytes": 4435,
+      "key": "spectral-slice.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\spectral-slice.png",
+      "sha256": "06f7d1a61e21ca00f3004b8755006e163c141dafed43456dcb3c4f0aa0518e1f"
+    },
+    {
+      "bytes": 39966,
+      "key": "turnaround.png",
+      "kind": "png",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\turnaround.png",
+      "sha256": "707b2fb4469fe675c9d5632970269ef877fb1f1bf4f43a5572945850c4cb3652"
+    },
+    {
+      "bytes": 868736,
+      "key": "wallabia-bicolor-call.qac",
+      "kind": "qac",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\wallabia-bicolor-call.qac",
+      "sha256": "67120f65e943d8996244ea61b0377cb80a5327b2c699e3e30039d1cb95cdd062"
+    },
+    {
+      "bytes": 1578752,
+      "key": "wallabia-bicolor-field.emf",
+      "kind": "emf",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\wallabia-bicolor-field.emf",
+      "sha256": "ce28d87ad6a0886b8e710317c1c05187fcfb4abfeacdff7648d7cb4a757505d0"
+    },
+    {
+      "bytes": 266096,
+      "key": "wallabia-bicolor-pbr.10d",
+      "kind": "10d",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\wallabia-bicolor-pbr.10d",
+      "sha256": "47320bf160c3354b8d760b8e3357a639c1b7618a8aa15c41753cc2aab5e50918"
+    },
+    {
+      "bytes": 414568,
+      "key": "wallabia-bicolor.10d",
+      "kind": "10d",
+      "path": "\\\\?\\C:\\github\\synth\\production\\intenteco-wbic-03b-r8\\wallabia-bicolor.10d",
+      "sha256": "013603b6b1e7221f52cd031a7b5a6aa51cdada04e1897e8bb6ad5b1faebebe8b"
+    }
+  ],
+  "review_status": "pending",
+  "schema": "synth.production-receipt/v1",
+  "source_sha256": "2eec14643d1e34154c0026464be02decf83d1306d24492eaf34b4733840521de",
+  "strict_replay_verified": true,
+  "visual_acceptance": "pending inspection"
+}

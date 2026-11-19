@@ -1,0 +1,43 @@
+{
+  "schema": "synth.jobs/v1",
+  "items": [
+    {
+      "id": "wallabia-bicolor-taxon-ttl",
+      "kind": "compile",
+      "title": "Wallabia bicolor taxon & biophysical Turtle",
+      "source_path": "eco-intent/wallabia-bicolor/ontology/taxon.ttl",
+      "out_q42": "intenteco-wbic-03a-taxon.q42",
+      "interval_secs": 0,
+      "enabled": false,
+      "created_at": 1794972780,
+      "updated_at": 1794972891,
+      "next_run_at": 0,
+      "last_run_at": 1794972891,
+      "last_status": "ok",
+      "last_sha256": "5302ac52b7a57b9675c769b77a5b77a8782978442ccc1e68531a083fd851ca57",
+      "last_q42": "C:\\github\\eco-intent\\wallabia-bicolor\\dist\\taxon.q42",
+      "production_q42": "C:\\github\\synth\\production\\intenteco-wbic-03a-taxon.q42",
+      "quin_count": 500,
+      "run_count": 1
+    },
+    {
+      "id": "wallabia-bicolor-index-ttl",
+      "kind": "compile",
+      "title": "Wallabia bicolor DCAT index Turtle",
+      "source_path": "eco-intent/wallabia-bicolor/ontology/index.ttl",
+      "out_q42": "intenteco-wbic-03a-index.q42",
+      "interval_secs": 0,
+      "enabled": false,
+      "created_at": 1794972780,
+      "updated_at": 1794972892,
+      "next_run_at": 0,
+      "last_run_at": 1794972892,
+      "last_status": "ok",
+      "last_sha256": "bf75b7671598cdcb72a8e2d44fa60ea9aa3d52ae9bc268679e60d6fd9f703953",
+      "last_q42": "C:\\github\\eco-intent\\wallabia-bicolor\\dist\\index.q42",
+      "production_q42": "C:\\github\\synth\\production\\intenteco-wbic-03a-index.q42",
+      "quin_count": 70,
+      "run_count": 1
+    }
+  ]
+}
