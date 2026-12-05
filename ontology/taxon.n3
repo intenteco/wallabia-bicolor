@@ -1,0 +1,38 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/wallabia-bicolor>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Wallabia bicolor (Desmarest, 1804)" ;
+    dwc:vernacularName "Swamp Wallaby" ;
+    dwc:family "Macropodidae" ;
+    dwc:order "Diprotodontia" ;
+    dwc:taxonConceptID <https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531> ;
+    ecopunk:gbifUsageKey "2440149"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "588873"^^xsd:integer ;
+    ecopunk:domesticationStatus "wild_indigenous" ;
+    ecopunk:adultHeightM "0.82"^^xsd:double ;
+    ecopunk:adultLengthM "1.32"^^xsd:double ;
+    ecopunk:adultMassKg "17.0"^^xsd:double ;
+    ecopunk:coreBodyTempC "36.4"^^xsd:double ;
+    ecopunk:basalMetabolicRateW "22.5"^^xsd:double ;
+    prov:wasDerivedFrom <https://biodiversity.org.au/afd/taxa/c28d755d-229c-47d7-a6ea-7920f636f531> .
+
+<https://ecopunk.org/entity/taxa/wallabia-bicolor> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/poa-labillardierei> .
+<https://ecopunk.org/entity/taxa/wallabia-bicolor> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/lomandra-longifolia> .
+<https://ecopunk.org/entity/taxa/wallabia-bicolor> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/dicksonia-antarctica> .
+<https://ecopunk.org/entity/taxa/wallabia-bicolor> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/bursaria-spinosa> .
+<https://ecopunk.org/entity/taxa/wallabia-bicolor> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/callistemon-sieberi> .
+
+
+{
+    ?animal ecopunk:taxon <https://ecopunk.org/entity/taxa/wallabia-bicolor> ;
+            ecopunk:grazesTarget ?plant .
+    ?plant ecopunk:taxon ?plantTaxon .
+    <https://ecopunk.org/entity/taxa/wallabia-bicolor> ecopunk:canGrazeTaxon ?plantTaxon .
+} => {
+    ?animal ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/wallabia-bicolor#morph_forage_graze_posture> .
+    ?plant ecopunk:receivesDefoliationImpulse "0.18"^^xsd:double .
+} .

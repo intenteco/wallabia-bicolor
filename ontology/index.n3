@@ -1,0 +1,17 @@
+@prefix qualia: <https://qualiadb.org/ontology/> .
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/wallabia-bicolor>
+    a ecopunk:TaxonEmbodiment ;
+    dct:title "Wallabia bicolor (Desmarest, 1804) (Swamp Wallaby)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    ecopunk:domesticationStatus "wild_indigenous" ;
+    qualia:stratumL0 "substrate_contact_and_burrow_or_pasture_horizon_m64" ;
+    qualia:stratumL1 "skl2_axial_appendicular_dqs_biomechanical_rig" ;
+    qualia:stratumL2 "respiratory_pelage_and_foraging_soft_tissue_mrp1" ;
+    qualia:stratumL3 "keratin_collagen_atp_metabolic_energetics" ;
+    qualia:stratumL4 "myocyte_sarcomere_and_mechanoreceptor_afferents" ;
+    qualia:stratumL5 "trophic_grazing_seed_dispersal_and_nutrient_cycling" ;
+    qualia:stratumL6QuantumPhysics "avian_cryptochrome_radical_pair_and_mitochondrial_electron_transport" .

@@ -1020,7 +1020,6 @@ let m_myo_caudal_flexors = capability.invoke("hypermedia.manifold.loft", {
 let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {
     title: "Wallabia bicolor (Desmarest, 1804) — 3-Layer Zoological CAD",
     parts: [
-        { key: "ground_contact_pad", mesh: m_ground_pad, semantic_id: "ENVO:01000220#ground_contact_pad", color: [0.36, 0.34, 0.31, 1.0], roughness: 0.92, metallic: 0.0, shading: "flat" },
         { key: "axial_dorsal_flank", mesh: m_axial_body, semantic_id: "UBERON:0002416#axial_dorsal_flank", color: [0.18, 0.15, 0.13, 1.0], roughness: 0.84, metallic: 0.01, shading: "smooth" },
         { key: "flank_countershading_band", mesh: m_flank_trans, semantic_id: "UBERON:0002099#flank_countershading_band", color: [0.36, 0.23, 0.15, 1.0], roughness: 0.82, metallic: 0.01, shading: "smooth" },
         { key: "ventral_rufous_pelage", mesh: m_ventral_rufous, semantic_id: "UBERON:0002099#ventral_rufous_pelage", color: [0.64, 0.34, 0.15, 1.0], roughness: 0.78, metallic: 0.01, shading: "smooth" },
@@ -1111,132 +1110,6 @@ let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {
     ]
 });
 
-
-// 24-Joint PGA Biomechanical Rig + Two-Bone IK Grounded Contact + NLA Posture Evaluation
-let hind_ik_left = capability.invoke("hypermedia.kinetics.solve_two_bone_ik", {
-    root: [-0.132, 0.382, -0.115],
-    target: [-0.135, 0.048, -0.076],
-    pole: [-0.135, 0.280, 0.240],
-    upper_length: 0.215,
-    lower_length: 0.242
-});
-let hind_ik_right = capability.invoke("hypermedia.kinetics.solve_two_bone_ik", {
-    root: [0.132, 0.382, -0.115],
-    target: [0.135, 0.048, -0.076],
-    pole: [0.135, 0.280, 0.240],
-    upper_length: 0.215,
-    lower_length: 0.242
-});
-let fore_ik_right = capability.invoke("hypermedia.kinetics.solve_two_bone_ik", {
-    root: [0.065, 0.562, 0.136],
-    target: [0.088, 0.388, 0.228],
-    pole: [0.110, 0.440, 0.050],
-    upper_length: 0.128,
-    lower_length: 0.122
-});
-let nla_browse_alert = capability.invoke("hypermedia.kinetics.evaluate_nla_channelbag", {
-    strips: [
-        {
-            name: "browse_to_alert_cervical",
-            start_time: 0.0,
-            end_time: 1.0,
-            weight: 1.0,
-            blend_mode: "replace",
-            start_val: [0.0, -0.35, 0.0],
-            end_val: [0.0, 0.12, 0.0],
-            transition: "cubic"
-        },
-        {
-            name: "pinna_ear_swivel",
-            start_time: 0.15,
-            end_time: 0.85,
-            weight: 0.65,
-            blend_mode: "add",
-            start_val: [0.0, 0.0, 0.0],
-            end_val: [0.18, 0.08, -0.10],
-            transition: "sine"
-        }
-    ],
-    eval_time: 0.55
-});
-let fauna_rig = capability.invoke("hypermedia.kinetics.rig_biomechanical_archetype", {
-    archetype: "macropod_saltatorial",
-    macro_state: "grazing",
-    speed_m_s: 1.05,
-    turn_rate_rad_s: 0.04,
-    dt_sec: 0.033,
-    emit_emf_qac: false
-});
-
-// Directional Fur PBR Maps + Chiang Elliptical Hair BSDF + Topology/BVH 10D Compilation
-let fur_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
-    side: 256,
-    seed: 304,
-    tint: [0.22, 0.18, 0.16],
-    contrast: 0.34,
-    relief: 0.004,
-    bands: [28, 3],
-    band_strength: 0.42,
-    roughness: 0.82,
-    metallic: 0.0
-});
-let fur_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
-    colour: fur_maps.colour,
-    normal: fur_maps.normal,
-    orm: fur_maps.orm
-});
-let hair_bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
-    closure: "chiang_hair",
-    base_color: [0.18, 0.15, 0.13],
-    roughness: 0.82,
-    metallic: 0.0,
-    ior: 1.55,
-    coat_weight: 0.0,
-    thin_film_nm: 0.0,
-    preview_size: 128
-});
-let hair_bsdf_png = capability.invoke("hypermedia.radiance.encode_rgba_png", {
-    image: hair_bsdf.preview_rgba
-});
-let pbr_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
-    mesh: m_axial_body,
-    albedo: fur_maps.colour,
-    topology: true,
-    spatial_index: true,
-    camera_position: [1.4, 0.75, 1.4],
-    camera_target: [0.0, 0.50, -0.04],
-    camera_up: [0.0, 1.0, 0.0],
-    camera_fov: 38.0,
-    camera_near: 0.1
-});
-
-// Endothermic Core (36.3 C) & Muscle Bioelectric .emf Volume + Spectral Slice
-let wallaby_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
-    origin: [-0.35, -0.05, -1.00],
-    voxel_size: 0.05,
-    grid_dims: [2, 3, 4],
-    epoch_s: 1700000000.0,
-    sources: [
-        { position: [0.00, 0.52,  0.07], e_amplitude: [320.0, 45.0, 80.0],  wavelength_nm: 660.0, phase: 0.00, stokes: [0.24, 0.0, 0.0] },
-        { position: [0.00, 0.77,  0.26], e_amplitude: [210.0, 35.0, 50.0],  wavelength_nm: 620.0, phase: 0.15, stokes: [0.16, 0.0, 0.0] },
-        { position: [-0.12, 0.31, -0.02], e_amplitude: [280.0, 60.0, 110.0], wavelength_nm: 585.0, phase: 0.30, stokes: [0.18, 0.05, 0.0] },
-        { position: [0.12, 0.31, -0.02], e_amplitude: [280.0, 60.0, 110.0], wavelength_nm: 585.0, phase: 0.30, stokes: [0.18, 0.05, 0.0] },
-        { position: [0.00, 0.18, -0.45], e_amplitude: [140.0, 20.0, 40.0],  wavelength_nm: 510.0, phase: 0.45, stokes: [0.10, 0.0, 0.0] }
-    ]
-});
-let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", {
-    emf: wallaby_emf,
-    axis: "x",
-    slice_index: 7,
-    width: 256,
-    height: 256,
-    exposure: 0.0020
-});
-let spectral_png = capability.invoke("hypermedia.radiance.encode_rgba_png", {
-    image: spectral_slice
-});
-
-// Swamp Wallaby Low Nasal Grunt (~195 Hz) + Heavy Hind-Foot Ground Thump (~68 Hz) -> .qac
 let raw_grunt = capability.invoke("hypermedia.acoustics.synthesize_tone", {
     frequency: 195.0,
     sample_rate: 48000,
@@ -1278,17 +1151,186 @@ let wallaby_qac = capability.invoke("hypermedia.acoustics.encode_aac", {
     cue_profile: "acoustic_pcm_stft_hoa_modal_v1"
 });
 
-let mut asset = {files: [
-    {key: "wallabia-bicolor.10d", resource: assembly.container_10d},
-    {key: "wallabia-bicolor-pbr.10d", resource: pbr_10d},
-    {key: "wallabia-bicolor-field.emf", resource: wallaby_emf},
-    {key: "wallabia-bicolor-call.qac", resource: wallaby_qac},
-    {key: "turnaround.png", resource: assembly.turntable_png},
-    {key: "blueprint.svg", resource: assembly.blueprint_svg},
-    {key: "spectral-slice.png", resource: spectral_png},
-    {key: "fur-colour.png", resource: fur_pbr_set.colour},
-    {key: "fur-normal.png", resource: fur_pbr_set.normal},
-    {key: "fur-orm.png", resource: fur_pbr_set.orm},
-    {key: "hair-bsdf.png", resource: hair_bsdf_png},
-    {key: "rig-packet.json", resource: fauna_rig.small_llm_packet_resource}
-]};
+let frame_mesh = capability.invoke("hypermedia.manifold.simplify", {
+    mesh: assembly.mesh, mode: "decimate", target_triangles: 4800, max_error: 0.0063
+});
+let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", {
+    mesh: frame_mesh, iterations: 4
+});
+let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", {
+    mesh: frame_mesh, uvs: unwrapped.uvs
+});
+let surface_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
+    side: 512, seed: 81488, tint: [0.300, 0.240, 0.200], contrast: 0.28, relief: 0.004,
+    bands: [28, 4], band_strength: 0.34, roughness: 0.84, metallic: 0.0
+});
+let surface_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
+    colour: surface_maps.colour, normal: surface_maps.normal, orm: surface_maps.orm
+});
+let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
+    closure: "principled_v2", base_color: [0.300, 0.240, 0.200],
+    roughness: 0.84, metallic: 0.0, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
+});
+
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh,
+    source_10d: unwrapped.container_10d,
+    tangents: mikkt.tangents,
+    bsdf_graph: bsdf.bsdf_json,
+    colour_map: surface_pbr_set.colour,
+    normal_map: surface_pbr_set.normal,
+    orm_map: surface_pbr_set.orm,
+    albedo: surface_maps.colour,
+    entity_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor",
+    topology: true,
+    spatial_index: true
+});
+
+// Zoological Axial + Appendicular SKL2 Biomechanical Rig
+let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
+    source: pbr_base,
+    joints: [
+        { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_pelvis_root", swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.205, segment_mass_kg: 6.46, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_thoracic_spine", parent: 0, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.3696, segment_mass_kg: 4.76, epistemic_tier: 1, confidence_q8: 242 },
+        { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_cervical_neck", parent: 1, swing_twist_rad: [0.65, 0.65, -0.50, 0.50], solver_regime: 0, bone_length_m: 0.2376, segment_mass_kg: 1.7, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_cranium_jaw", parent: 2, swing_twist_rad: [0.55, 0.55, -0.45, 0.45], solver_regime: 0, bone_length_m: 0.1848, segment_mass_kg: 1.36, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_appendage_left", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.369, segment_mass_kg: 1.02, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_appendage_right", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.369, segment_mass_kg: 1.02, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_caudal_tail", parent: 0, swing_twist_rad: [0.55, 0.55, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.3168, segment_mass_kg: 0.68, epistemic_tier: 1, confidence_q8: 235 }
+    ]
+});
+
+let rig_binds = [
+    { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_pelvis_root", world_position_m: [0.0, 0.369, -0.1584], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_thoracic_spine", world_position_m: [0.0, 0.4264, 0.132], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_cervical_neck", world_position_m: [0.0, 0.5576, 0.3168], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_cranium_jaw", world_position_m: [0.0, 0.656, 0.4488], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_appendage_left", world_position_m: [-0.126, 0.123, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_appendage_right", world_position_m: [0.126, 0.123, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_caudal_tail", world_position_m: [0.0, 0.287, -0.462], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+];
+
+let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 0.396, actor_group_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor"
+});
+
+let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 0.396, actor_group_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor",
+    morph_targets: [
+        {
+            iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#morph_respiratory_ribcage_expansion",
+            deltas: [
+                { vertex: 0, position_m: [0.0126, 0.0164, 0.0] },
+                { vertex: 1, position_m: [-0.0126, 0.0164, 0.0] }
+            ]
+        },
+        {
+            iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#morph_forage_graze_posture",
+            deltas: [
+                { vertex: 2, position_m: [0.0, -0.0656, 0.0528] },
+                { vertex: 3, position_m: [0.0, -0.0492, 0.0] }
+            ]
+        },
+        {
+            iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#morph_vocal_gular_call",
+            deltas: [
+                { vertex: 4, position_m: [0.0, 0.0246, 0.0264] }
+            ]
+        }
+    ]
+});
+
+let pheno_female = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.01, mass_kg: 14.96, rest_height_m: 0.82, pivot_m: [0.0, 0.0, 0.0],
+    initial_spring_displacement_m: -0.0164, initial_spring_velocity_m_s: 0.0
+});
+let pheno_male = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.01, mass_kg: 19.04, rest_height_m: 0.82, pivot_m: [0.0, 0.0, 0.0],
+    initial_spring_displacement_m: 0.0205, initial_spring_velocity_m_s: 0.0
+});
+
+let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
+    source: skl2.container_10d,
+    taxon_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor",
+    envelope: { length_m: [0.0001, 3.96], width_m: [0.0001, 1.26], height_m: [0.0001, 2.46], mass_kg: [1e-06, 51.0] },
+    frame_mass_kg: 17.0,
+    phenotypes: [
+        { mesh: base_skin.mesh, mass_kg: 17.0 },
+        { mesh: pheno_female.mesh, mass_kg: 14.96 },
+        { mesh: pheno_male.mesh, mass_kg: 19.04 }
+    ],
+    mode_count: 2,
+    affordances: [
+        { action_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#act_locomote_and_forage", anchor_joint_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_pelvis_root", capability_iri: "https://ecopunk.org/ontology/biosphere#TerrestrialOrArborealLocomotion", topic_iri: "https://ecopunk.org/topic/fauna_locomotion", category: "physical" },
+        { action_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#act_graze_or_perch", anchor_joint_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_cranium_jaw", capability_iri: "https://ecopunk.org/ontology/biosphere#TrophicGrazeOrPerch", topic_iri: "https://ecopunk.org/topic/herbivore_bite_impulse", category: "biological" },
+        { action_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#act_acoustic_vocalization", anchor_joint_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#joint_cervical_neck", capability_iri: "https://ecopunk.org/ontology/biosphere#BioacousticCall", topic_iri: "https://ecopunk.org/topic/fauna_vocalization", category: "sensing" }
+    ],
+    developmental_keyframes: [
+        { age_days: 1.0, stage: 0, crown_scale: 0.14, trunk_scale: 0.14, lai_multiplier: 0.10 },
+        { age_days: 60.0, stage: 1, crown_scale: 0.48, trunk_scale: 0.50, lai_multiplier: 0.55 },
+        { age_days: 730.0, stage: 2, crown_scale: 1.00, trunk_scale: 1.00, lai_multiplier: 1.00 },
+        { age_days: 3285.0, stage: 3, crown_scale: 0.96, trunk_scale: 0.98, lai_multiplier: 0.85 },
+        { age_days: 4000.0, stage: 4, crown_scale: 0.92, trunk_scale: 0.92, lai_multiplier: 0.05 }
+    ]
+});
+
+let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
+    source: base_skin.mesh,
+    geometry_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#gtop",
+    metric_regime: "Euclidean",
+    graphs: [
+        {
+            graph_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#foot_perch_and_foraging_sockets",
+            role: "SemanticOverlay",
+            morphology: "DirectedMultigraph",
+            anchors: [
+                { domain: "Vertex", cell_index: 0 },
+                { domain: "Vertex", cell_index: 1 },
+                { domain: "Vertex", cell_index: 2 }
+            ],
+            edges: []
+        }
+    ]
+});
+
+let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1400, max_error: 0.0126 });
+let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 450, max_error: 0.0336 });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor#lod2", topology: true, spatial_index: true });
+
+let substrate_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
+    origin_lat_lon: [-35.34, 148.95], base_elevation_m: 545.0, grid_side: 16, record_mode: "strata",
+    strokes: [{ op: "smooth", x: 8.0, y: 8.0, radius: 6.5, strength: 0.25, falloff: "gaussian" }]
+});
+
+let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-0.252, -0.02, -0.792], voxel_size: 0.462, grid_dims: [3, 3, 3], epoch_s: 1732060800.0,
+    sources: [
+        { position: [0.0, 0.41, 0.0], e_amplitude: [28.0, 12.0, 18.0], wavelength_nm: 9800.0, phase: 0.0, stokes: [0.16, 0.0, 0.0] },
+        { position: [0.0, 0.615, 0.33], e_amplitude: [18.0, 8.0, 12.0], wavelength_nm: 9600.0, phase: 0.2, stokes: [0.12, 0.0, 0.0] }
+    ],
+    constitutive: { epsilon_r: 42.0, mu_r: 1.0, conductivity_s_per_m: 0.52, model: "metabolic_bioelectric_thermal_plume", label: "Wallabia bicolor (Desmarest, 1804) metabolic & bioelectric EMF" }
+});
+let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "x", slice_index: 1, width: 256, height: 256, exposure: 0.25 });
+let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
+
+let mut asset = { files: [
+    { key: "wallabia-bicolor.10d", resource: eont_10d.container_10d },
+    { key: "wallabia-bicolor-pbr.10d", resource: eont_10d.container_10d },
+    { key: "wallabia-bicolor-skinned.10d", resource: skinned.container_10d },
+    { key: "lods/lod0.10d", resource: skinned.container_10d },
+    { key: "lods/lod1.10d", resource: lod1_10d },
+    { key: "lods/lod2.10d", resource: lod2_10d },
+    { key: "wallabia-bicolor-gtop.q42", resource: gtop_res.gtop },
+    { key: "wallabia-bicolor-substrate.m64", resource: substrate_m64 },
+    { key: "wallabia-bicolor-field.emf", resource: field_emf },
+    { key: "wallabia-bicolor-call.qac", resource: wallaby_qac },
+    { key: "turnaround.png", resource: assembly.turntable_png },
+    { key: "blueprint.svg", resource: assembly.blueprint_svg },
+    { key: "spectral-slice.png", resource: spectral_slice_png },
+    { key: "pelage-albedo.png", resource: surface_pbr_set.colour },
+    { key: "pelage-normal.png", resource: surface_pbr_set.normal },
+    { key: "pelage-orm.png", resource: surface_pbr_set.orm }
+] };

@@ -1,223 +1,43 @@
-module <https://intenteco.org/wallabia-bicolor/actuation>;
-import "vibe:0.1/math" as m;
-import "vibe:0.3/nquin" as nquin;
-
+import "vibe:0.1/math" as math;
 requires [capability("capability.invoke")];
 
-// Wallabia bicolor (Desmarest, 1804) — Swamp Wallaby Runtime Actuation & Ethogram
-// Implements InstanceState64 ontogenetic stages, pentapedal browsing vs saltatorial hopping
-// state machine, ear-swivel sensory tracking, and aura/pulse runtime hooks.
+// Wallabia bicolor (Desmarest, 1804) (Swamp Wallaby) — Ground/Perch IK, Locomotion, Grazing/Foraging & Tiny-LLM Observation Bridge
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
 
-let parity = nquin.wire.compute_wire_parity([87, 98, 105, 99, 65]);
-
-// Resolve deterministic InstanceState64 ontogenetic stage and morphometric bounds
-pure fn resolve_instance_state64(
-    seed: i64,
-    ontogenetic_age_norm: f64,
-    site_vigor: f64,
-    sex_dimorphism_flag: i64,
-    pouch_occupancy_flag: i64,
-    coat_melanin_shift: f64,
-    tail_tip_albinism_01: f64
-) -> Record {
-    let age = m.clamp(ontogenetic_age_norm, 0.0, 1.0);
-    let vigor = m.clamp(site_vigor, 0.45, 1.25);
-
-    if age < 0.18 {
-        return {
-            stage_id: "pouch_young",
-            age_norm: age,
-            height_scale: (0.12 + (age / 0.18) * 0.23) * vigor,
-            independent_locomotion: false,
-            supports_pouch_occupancy: false,
-            melanin_shift: m.clamp(coat_melanin_shift, -0.15, 0.15),
-            tail_tip_albinism_01: m.clamp(tail_tip_albinism_01, 0.0, 1.0),
-            seed: seed
-        };
-    };
-    if age < 0.38 {
-        let t = (age - 0.18) / 0.20;
-        return {
-            stage_id: "juvenile_at_foot",
-            age_norm: age,
-            height_scale: (0.35 + t * 0.27) * vigor,
-            independent_locomotion: true,
-            supports_pouch_occupancy: false,
-            melanin_shift: m.clamp(coat_melanin_shift, -0.15, 0.15),
-            tail_tip_albinism_01: m.clamp(tail_tip_albinism_01, 0.0, 1.0),
-            seed: seed
-        };
-    };
-    if age < 0.60 {
-        let t = (age - 0.38) / 0.22;
-        return {
-            stage_id: "subadult",
-            age_norm: age,
-            height_scale: (0.62 + t * 0.24) * vigor,
-            independent_locomotion: true,
-            supports_pouch_occupancy: false,
-            melanin_shift: m.clamp(coat_melanin_shift, -0.15, 0.15),
-            tail_tip_albinism_01: m.clamp(tail_tip_albinism_01, 0.0, 1.0),
-            seed: seed
-        };
-    };
-
-    let t = (age - 0.60) / 0.40;
-    if sex_dimorphism_flag == 1 {
-        return {
-            stage_id: "adult_male",
-            age_norm: age,
-            height_scale: (0.94 + t * 0.21) * vigor,
-            independent_locomotion: true,
-            supports_pouch_occupancy: false,
-            melanin_shift: m.clamp(coat_melanin_shift, -0.15, 0.15),
-            tail_tip_albinism_01: m.clamp(tail_tip_albinism_01, 0.0, 1.0),
-            seed: seed
-        };
-    };
-
+pure fn on_spawn(terrain_y: f64, terrain_slope_x: f64, sex_morph_index: f64, age_days: f64) {
+    let scale = clamp(0.18 + 0.82 * clamp(age_days / 730.0, 0.0, 1.0), 0.18, 1.05);
     return {
-        stage_id: "adult_female",
-        age_norm: age,
-        height_scale: (0.86 + t * 0.14) * vigor,
-        independent_locomotion: true,
-        supports_pouch_occupancy: pouch_occupancy_flag == 1,
-        melanin_shift: m.clamp(coat_melanin_shift, -0.15, 0.15),
-        tail_tip_albinism_01: m.clamp(tail_tip_albinism_01, 0.0, 1.0),
-        seed: seed
+        foot_contact_y: terrain_y,
+        pelvis_pitch_rad: clamp(terrain_slope_x * 0.45, -0.35, 0.35),
+        ssm1_sex_dimorphism_pc0: (sex_morph_index - 0.5) * 0.8,
+        developmental_scale: scale
     };
 }
 
-// Evaluate Achilles elastic tendon recoil energy U = 0.5 * k * dL^2 (k = 42000 N/m)
-pure fn evaluate_achilles_recoil(speed_m_s: f64, crouch_01: f64) -> Record {
-    let k_achilles = 42000.0;
-    let max_strain_m = 0.0185;
-    let drive = m.clamp((speed_m_s - 2.0) / 11.2, 0.0, 1.0);
-    let delta_l = max_strain_m * (0.25 * crouch_01 + 0.75 * drive);
-    let energy_j = 0.5 * k_achilles * delta_l * delta_l;
+pure fn on_tick(speed_ms: f64, time_s: f64, foraging_active: f64, vocalizing: f64) {
+    let two_pi = 6.283185307179586;
+    let breath = 0.5 + 0.5 * math.sin(two_pi * 0.45 * time_s);
+    let stride = clamp(speed_ms / 3.5, 0.0, 1.0) * math.sin(two_pi * 2.1 * time_s);
     return {
-        k_achilles_n_m: k_achilles,
-        delta_l_m: delta_l,
-        elastic_energy_j: energy_j
+        morph_respiratory_ribcage_expansion: breath * 0.35,
+        morph_forage_graze_posture: clamp(foraging_active, 0.0, 1.0),
+        morph_vocal_gular_call: clamp(vocalizing, 0.0, 1.0),
+        limb_stride_swing_rad: stride * 0.55
     };
 }
 
-// Locomotor state machine + ear-swivel sensory tracking
-effect fn step_pulse(
-    speed_m_s: f64,
-    turn_rate_rad_s: f64,
-    threat_azimuth_rad: f64,
-    threat_01: f64,
-    dt_sec: f64,
-    state64: Record
-) budget(steps: 5000) -> Record {
-    let spd = m.clamp(speed_m_s, 0.0, 13.2);
-    let threat = m.clamp(threat_01, 0.0, 1.0);
-    let az = m.clamp(threat_azimuth_rad, -1.57, 1.57);
-
-    let mut gait_mode = "cryptic_freeze";
-    let mut macro_state = "alert_scan";
-    let mut cervical_pitch = -0.18;
-    let mut tail_prop_weight = 0.75;
-    let mut crouch_01 = 0.55;
-
-    if !state64.independent_locomotion {
-        gait_mode = "pouch_sheltered";
-        macro_state = "idle";
-        cervical_pitch = -0.10;
-        tail_prop_weight = 0.0;
-        crouch_01 = 0.90;
-    } else if threat > 0.72 && spd >= 3.2 {
-        gait_mode = "saltatorial_hop";
-        macro_state = "saltatorial_hop";
-        cervical_pitch = 0.08;
-        tail_prop_weight = 0.15;
-        crouch_01 = 0.30;
-    } else if spd >= 0.4 && spd <= 1.6 {
-        gait_mode = "pentapedal_browse";
-        macro_state = "grazing";
-        cervical_pitch = -0.36;
-        tail_prop_weight = 1.0;
-        crouch_01 = 0.78;
-    } else if spd > 1.6 {
-        gait_mode = "saltatorial_hop";
-        macro_state = "saltatorial_hop";
-        cervical_pitch = 0.05;
-        tail_prop_weight = 0.20;
-        crouch_01 = 0.35;
-    };
-
-    // Independent asymmetric pinna tracking toward acoustic stimulus
-    let ear_swivel_l = m.clamp(-az * 0.55 - 0.15 * threat, -0.75, 0.75);
-    let ear_swivel_r = m.clamp(az * 0.55 - 0.15 * threat, -0.75, 0.75);
-
-    let rig_step = capability.invoke("hypermedia.kinetics.rig_biomechanical_archetype", {
-        archetype: "macropod_saltatorial",
-        macro_state: macro_state,
-        speed_m_s: spd,
-        turn_rate_rad_s: m.clamp(turn_rate_rad_s, -3.5, 3.5),
-        dt_sec: m.clamp(dt_sec, 0.001, 0.1),
-        head_pitch: cervical_pitch,
-        head_yaw: m.clamp(az * 0.45, -0.72, 0.72),
-        ear_swivel_l: ear_swivel_l,
-        ear_swivel_r: ear_swivel_r,
-        hindlimb_crouch_01: crouch_01,
-        emit_emf_qac: false
-    });
-
-    let nla = capability.invoke("hypermedia.kinetics.evaluate_nla_channelbag", {
-        strips: [
-            {
-                name: "pentapedal_to_saltatorial",
-                start_time: 0.0,
-                end_time: 1.0,
-                weight: 1.0,
-                blend_mode: "replace",
-                start_val: [0.0, -0.36, tail_prop_weight],
-                end_val: [0.0, 0.08, 0.15],
-                transition: "cubic"
-            }
-        ],
-        eval_time: m.clamp(spd / 13.2, 0.0, 1.0)
-    });
-
-    let recoil = evaluate_achilles_recoil(spd, crouch_01);
-
+pure fn summarize_observation(satiety_01: f64, hydration_01: f64, social_flock_count: f64) {
     return {
-        gait_mode: gait_mode,
-        macro_state: macro_state,
-        cervical_pitch_rad: cervical_pitch,
-        ear_swivel_l_rad: ear_swivel_l,
-        ear_swivel_r_rad: ear_swivel_r,
-        tail_prop_weight: tail_prop_weight,
-        achilles_recoil: recoil,
-        nla_eval: nla,
-        rig: rig_step
+        taxon_iri: "https://ecopunk.org/entity/taxa/wallabia-bicolor",
+        domestication_status: "wild_indigenous",
+        satiety_01: satiety_01,
+        hydration_01: hydration_01,
+        social_flock_count: social_flock_count
     };
 }
 
-// Aura hook: bio-thermal IR (36.3 C) & acoustic thump warning envelope
-effect fn evaluate_aura(
-    bmr_watts: f64,
-    body_temp_c: f64,
-    threat_01: f64
-) budget(steps: 2000) -> Record {
-    let metabolic_gain = m.clamp(bmr_watts / 24.5, 0.5, 1.8);
-    let alarm_active = threat_01 > 0.65;
-    let thump_amplitude = if alarm_active { 0.75 } else { 0.0 };
-
-    return {
-        body_temp_c: body_temp_c,
-        bmr_watts: bmr_watts,
-        ir_wavelength_nm: 9350.0,
-        metabolic_gain: metabolic_gain,
-        alarm_thump_active: alarm_active,
-        alarm_thump_amplitude: thump_amplitude,
-        call_fundamental_hz: 195.0
-    };
-}
-
-// Default pulse / aura verification binding for adult female browsing state
-let default_state64 = resolve_instance_state64(304, 0.78, 1.0, 0, 1, 0.0, 0.05);
-let pulse = step_pulse(0.95, 0.04, 0.25, 0.20, 0.033, default_state64);
-let aura = evaluate_aura(24.5, 36.3, 0.20);
+let sample = on_tick(1.2, 0.8, 1.0, 0.0);
