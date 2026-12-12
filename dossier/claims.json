@@ -5220,5 +5220,8 @@
       "cases": []
     }
   ],
-  "native_gate_report_ref": ""
+  "native_gate_report_ref": "",
+  "enforcement_mode": "advisory",
+  "human_review_status": "unreviewed_publish_as_is",
+  "promoted_by_did": null
 }
