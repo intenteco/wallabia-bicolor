@@ -72,3 +72,13 @@ multiscale_strata:
   L4_CellularBiological: "myocyte_sarcomere_and_mechanoreceptor_afferents"
   L5_EcologicalGeomorphic: "trophic_grazing_seed_dispersal_and_nutrient_cycling"
   L6_QuantumPhysics: "avian_cryptochrome_radical_pair_and_mitochondrial_electron_transport"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:0fff092c96df681bc72c071b9b3fd95b164cd15221bc6b19aa0b9039f0f66ae5"
+  pre_upgrade_sha256: "0fff092c96df681bc72c071b9b3fd95b164cd15221bc6b19aa0b9039f0f66ae5"
